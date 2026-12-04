@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#071329">
+    <meta name="description" content="A thoughtful shopping dashboard to plan purchases, manage your budget, and shop smarter.">
+    <meta name="google-client-id" content="855121155432-dj8cc2fpt4dbsrd9p2k5rv41036sfmj4.apps.googleusercontent.com">
+    <title>SmartCart AI — Smart shopping, made simple</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://accounts.google.com/gsi/client" async defer onload="window.initGoogleAuth?.()"></script>
+    <script defer src="js/script.js"></script>
+  </head>
+  <body data-google-client-id="">
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+        <a class="brand" href="#dashboard" aria-label="SmartCart AI dashboard">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          <span class="brand-copy"><strong>smartcart<span>ai</span></strong><small>SHOP SMARTER</small></span>
+        </a>
+        <div class="workspace-label">WORKSPACE</div>
+        <nav class="nav-list">
+          <a class="nav-link active" href="#dashboard" data-page="dashboard"><span class="nav-icon">⌂</span>Dashboard</a>
+          <a class="nav-link" href="#shopping-list" data-page="shopping-list"><span class="nav-icon">☷</span>My shopping list<span class="nav-count" id="nav-cart-count">0</span></a>
+          <a class="nav-link" href="#scanner" data-page="scanner"><span class="nav-icon">▦</span>Barcode scanner</a>
+          <a class="nav-link" href="#budget" data-page="budget"><span class="nav-icon">◉</span>Budget & predictor</a>
+          <a class="nav-link" href="#suggestions" data-page="suggestions"><span class="nav-icon">✳</span>AI suggestions<span class="nav-new">NEW</span></a>
+          <a class="nav-link" href="#reminders" data-page="reminders"><span class="nav-icon">♧</span>Reminders<span class="nav-count" id="nav-reminder-count">0</span></a>
+          <a class="nav-link" href="#history" data-page="history"><span class="nav-icon">↗</span>Shopping history</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="tip-card">
+            <span class="tip-spark">✦</span>
+            <strong>A little planning goes a long way.</strong>
+            <p>Smart picks today. More left for tomorrow.</p>
+            <button type="button" class="tip-link" data-navigate="suggestions">Explore smart tips <span>→</span></button>
+          </div>
+          <a class="nav-link settings-link" href="#settings" data-page="settings"><span class="nav-icon">⚙</span>Settings</a>
+          <div class="sidebar-foot">SMARTER CHOICES, EVERY DAY <span>✦</span></div>
+        </div>
+      </aside>
+
+      <div class="mobile-scrim" id="mobile-scrim"></div>
+      <main class="main-area">
+        <header class="topbar">
+          <div class="topbar-left">
+            <button type="button" class="icon-button mobile-menu" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+            <div class="breadcrumb"><span>Workspace</span><span class="crumb-separator">/</span><strong id="page-breadcrumb">Dashboard</strong></div>
+          </div>
+          <div class="topbar-actions">
+            <button type="button" class="icon-button theme-toggle" id="theme-toggle" aria-label="Switch color theme" title="Switch theme"><span id="theme-icon">☼</span></button>
+            <div class="topbar-divider"></div>
+            <div class="user-area" id="user-area"></div>
+          </div>
+        </header>
+        <div class="page-wrap">
+          <div id="view-root" tabindex="-1"></div>
+        </div>
+      </main>
+    </div>
+    <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+  </body>
+</html>

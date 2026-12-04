@@ -1,0 +1,5 @@
+backend/venv/
+backend/__pycache__/
+**/__pycache__/
+database/*.db
+database/*.db-*
